@@ -1,4 +1,5 @@
 # Tech Journal
+* [[Helpful Commands]]
 * [[SYS255]]
   * [[SYS255 Linux Configuration]]
 * [[FOR240]]
