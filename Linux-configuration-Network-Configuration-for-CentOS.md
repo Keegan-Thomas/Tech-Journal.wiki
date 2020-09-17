@@ -2,4 +2,4 @@
 
 ***
 
-There are two ways to configure CentOS one is to use the command line which I have not done. It's quite confusing or by using a built-in GUI to edit the configurations by utilizing the command nmtui 
+There are two ways to configure CentOS. One is to use the command line which I have not done as it's quite confusing. Or you can use a built-in GUI to edit the configurations by utilizing the command nmtui the GUI should look like this 
