@@ -99,4 +99,10 @@ sudo md5sum file/image: will create an md5 hash value for the file or image
 
 sudo sha256sum file/image: will create an SHA256 hash value for the file or image 
 
+useradd: is the command to add a user example adduser champlain
+
+passwd: this command adds a paaword to a user account passwd champlain 
+
+
+
 
