@@ -12,7 +12,9 @@ In order to configure the dhcp you need to be in root or run the command with su
 
 This is where the configuration files are located. 
 
+
 ![DHCP config options](https://user-images.githubusercontent.com/70591894/94175261-10c4ca00-fe5c-11ea-821f-909daa83a527.png)
+
 
 This is what your configuration should look like for a dhcp you want to subsidize the IPs and gateways for your own settings. if you want to check to see if the dhcp server is working you can start the server with the command systemctl start dhcp.  
 
