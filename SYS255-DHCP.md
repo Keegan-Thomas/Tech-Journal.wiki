@@ -35,4 +35,4 @@ You can use Wireshark to see the traffic of dhcp packets. To see these packets y
 
 ![DHCP Wireshark](https://user-images.githubusercontent.com/70591894/94177413-17a10c00-fe5f-11ea-8085-2eb7f584ad3a.png)
 
-
+similar to the TCP handshake dhcp also has a form of handshake with the communication between the server and computer. 
