@@ -29,4 +29,10 @@ What the firewall setting should look like.
 
 ***
 
+# DHCP packet traffic 
+
+You can use Wireshark to see the traffic of dhcp packets. To see these packets you can search by the port numbers 67, and 68. 
+
+![DHCP Wireshark](https://user-images.githubusercontent.com/70591894/94177413-17a10c00-fe5f-11ea-8085-2eb7f584ad3a.png)
+
 
