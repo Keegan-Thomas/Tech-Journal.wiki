@@ -8,6 +8,7 @@ Linux installing DHCP to do this a user can use the yum command which would look
 # Configure DHCP 
 
 In order to configure the dhcp you need to be in root or run the command with sudo in order to do this you need a text editor to edit the files I used vi but nano is easier. 
+
 ![DHCP config options](https://user-images.githubusercontent.com/70591894/94174007-4c5e9480-fe5a-11ea-9092-85890c07c634.png)
 
 This is where the configuration files are located. 
