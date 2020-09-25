@@ -1,0 +1,3 @@
+# Configuring SSH on Linux  
+
+Utilizing the command vi /etc/ssh/sshd_config you can edit the configuration settings. This will open the config file. The section you are looking for is under authentication which you will need to change the #permitrootlogin no by removing # you will then need to restart the service by running the command sudo systemctl reload sshd.service this will prevent remote access to the root. 
