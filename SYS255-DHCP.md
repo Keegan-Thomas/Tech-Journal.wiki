@@ -35,4 +35,4 @@ You can use Wireshark to see the traffic of dhcp packets. To see these packets y
 
 ![DHCP Wireshark](https://user-images.githubusercontent.com/70591894/94177413-17a10c00-fe5f-11ea-8085-2eb7f584ad3a.png)
 
-similar to the TCP handshake dhcp also has a form of handshake with the communication between the server and computer. 
+similar to the TCP handshake dhcp also has a form of handshake with the communication between the server and computer. You can see this in the capture above ignoring the first packet with the release which allows a new Ip to be assigned with DHCP the standard handshake is Discover, Offer, Request, and ACK. Discover is the initial communication saying "Hey can I have an IP?". While the router will follow up with an offer of an "IP". The computer will then request the IP that is offered then the server will acknowledge the request for the IP and reserve it so it does not assign it to any other computers.
