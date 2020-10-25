@@ -8,6 +8,8 @@
   * [[SYS255 Securing SSH]]
   * [[SYS255 ADDS and Group Policy]]
   * [[SYS255 Assement Action Plan]]
+  * [[SYS255 Linux Domain Join]] 
+  * [[SYS255 Apache Installation]]
 * [[FOR240]]
   * [[FOR240 Linux Imagging]]
 * [[NET150]]
