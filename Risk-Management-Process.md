@@ -13,3 +13,5 @@ _**Transference**_: When an organization places the cost of loss that risk repre
 _**Mitigation**_: The implementation of safeguards, controls, and countermeasures to reduce and/or eliminate vulnerabilities or block threats
 
 _**Rejecting**_: Denying that a risk exists or hoping that it will never be realized is not a very valid risk management process.
+*** 
+### Risk Assessment
