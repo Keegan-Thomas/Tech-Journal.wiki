@@ -14,6 +14,21 @@ _**Mitigation**_: The implementation of safeguards, controls, and countermeasure
 
 _**Rejecting**_: Denying that a risk exists or hoping that it will never be realized is not a very valid risk management process.
 *** 
+### Risk Identification
+
+_**External Risks:**_: Are risks that originate from a source outside the organization including malicious actors, malicious code, and natural disasters 
+
+_**Internal Risks**_: Are risks that originate from within the organization including malicious insiders, mistakes made by authorized users, and equipment failures
+
+_**Multiparty Risks**_: Are risks that impact more than one organization. For example, a power outage is an example of a multiparty risk another example is a compromise of a SaaS provider's database. 
+
+_**Legacy Systems**_: Are a unique risk type because they are outdated systems that often do not receive updates and the cybersecurity team must take extraordinary measures to protect them against unpatched vulnerabilities. 
+
+_**Intellectual Property Theft Risks**_: Happens when a company possesses trade secrets or other proprietary information. Which if disclosed could compromise the organization's business advantage. 
+
+_**Software Compliance/Licensing Risks**_: Occurs when an organization licenses software from a vendor and intentionally or accidentally runs afoul of usage limitations that expose the customer to financial and legal risk. 
+
+***
 ### Risk Assessment
 
 _**Qualitative risk analysis**_: Is a situation and scenario-based calculation of risk rather than a numerical focused one. 
@@ -62,3 +77,4 @@ _**Control Gap**_: The amount of risk that is reduced by implementing safeguards
 _**Total Risk**_: Total risk is the amount of risk an organization would face if no safeguards were implemented 
 
 _**Total Risk Formula**_: threats + vulnerabilities + asset value = total risk 
+***
