@@ -53,7 +53,7 @@ _**Inherent risk**_: The level of natural or default risk that exists in an envi
 
 _**Residual Risk**_: The risk that remains once countermeasures are implemented, Residual risk consists of any threats to specific assets against which upper management chooses not to implement a safeguard. 
 
-Residual Risk Formula: total risk - controls gap = residual risk
+_**Residual Risk Formula**_: total risk - controls gap = residual risk
 
 _**Control Risk**_: Risk that is introduced with the introduction of the countermeasure to an environment
 
@@ -61,4 +61,4 @@ _**Control Gap**_: The amount of risk that is reduced by implementing safeguards
 
 _**Total Risk**_: Total risk is the amount of risk an organization would face if no safeguards were implemented 
 
-Total Risk Formula: threats + vulnerabilities + asset value = total risk 
+_**Total Risk Formula**_: threats + vulnerabilities + asset value = total risk 
