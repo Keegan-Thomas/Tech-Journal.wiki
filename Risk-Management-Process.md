@@ -32,4 +32,13 @@ Qualitative Risk Assessment Techniques:
 * Interview — A face-to-face interaction with subject matter experts or those with direct experience of an event or situation
 * Risk matrix - A form of risk assessment that is performed on a basic graph or chart
 
+Quantitative Risk Assessment: 
+1. Inventory assets and assign an asset value (AV). 
+2. Research each asset and produce a list of all possible threats to each individual asset. For each listed threat, calculate the EF and SLE.
+   a. Exposure Factor: What percentage of assets will be lost
+   b. Single Loss Expectancy: How much $ for a single loss
+3. Perform a threat analysis to calculate the likelihood of each threat being realized within a single year — An annualized rate of occurrence (ARO).
+4. Derive the overall loss potential per threat by calculating Annualized loss expectancy (ALE).
+5. Research countermeasures for each threat, and then calculate the changes to ARO and ALE based on an applied countermeasure. 
+6. Perform a cost-benefit analysis of each countermeasure for each threat for each asset. Select the most appropriate response to each threat.
 
