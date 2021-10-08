@@ -27,7 +27,7 @@ Qualitative Risk Assessment Techniques:
 * Focus groups — Using study, research, or discussion groups centered around a single topic 
 * Surveys — A broad-range data-gathering technique that seeks to pull relevant information from any source 
 * Questionnaires — asking a series of questions 
-* Checklist s— An inventory list that must be assessed against a process, task, or storage 
+* Checklists — An inventory list that must be assessed against a process, task, or storage 
 * One-on-one meeting — A meeting between peers to discuss a topic 
 * Interview — A face-to-face interaction with subject matter experts or those with direct experience of an event or situation
 * Risk matrix - A form of risk assessment that is performed on a basic graph or chart
@@ -35,10 +35,30 @@ Qualitative Risk Assessment Techniques:
 Quantitative Risk Assessment: 
 1. Inventory assets and assign an asset value (AV). 
 2. Research each asset and produce a list of all possible threats to each individual asset. For each listed threat, calculate the EF and SLE.
+
    a. Exposure Factor: What percentage of assets will be lost
+
    b. Single Loss Expectancy: How much $ for a single loss
 3. Perform a threat analysis to calculate the likelihood of each threat being realized within a single year — An annualized rate of occurrence (ARO).
 4. Derive the overall loss potential per threat by calculating Annualized loss expectancy (ALE).
 5. Research countermeasures for each threat, and then calculate the changes to ARO and ALE based on an applied countermeasure. 
 6. Perform a cost-benefit analysis of each countermeasure for each threat for each asset. Select the most appropriate response to each threat.
 
+*** 
+### Risk Management Extra Concepts
+
+_**Risk Register**_: A document that inventories all of the identified risks to an organization or system
+
+_**Inherent risk**_: The level of natural or default risk that exists in an environment, or system prior to any risk management efforts being performed
+
+_**Residual Risk**_: The risk that remains once countermeasures are implemented, Residual risk consists of any threats to specific assets against which upper management chooses not to implement a safeguard. 
+
+Residual Risk Formula: total risk - controls gap = residual risk
+
+_**Control Risk**_: Risk that is introduced with the introduction of the countermeasure to an environment
+
+_**Control Gap**_: The amount of risk that is reduced by implementing safeguards
+
+_**Total Risk**_: Total risk is the amount of risk an organization would face if no safeguards were implemented 
+
+Total Risk Formula: threats + vulnerabilities + asset value = total risk 
