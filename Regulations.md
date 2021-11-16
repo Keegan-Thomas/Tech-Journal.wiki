@@ -32,6 +32,7 @@ Services, JCB International)
 
 **PCI-DSS COntrols Overview:**
 
+![image](https://user-images.githubusercontent.com/70591894/142047284-5ac6c9b2-475e-4ff1-adef-2bba68835879.png)
 ***
 ## Gramm-Leach-Bliley (GLBA) and Sarbanes-Oxley (SOX)
 
