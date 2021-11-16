@@ -30,9 +30,17 @@ payment processing and validation
 ( companies like Visa, MasterCard, American Express, Discover Financial 
 Services, JCB International)
 
-**PCI-DSS COntrols Overview:**
+**PCI-DSS Controls Overview:**
 
 ![image](https://user-images.githubusercontent.com/70591894/142047284-5ac6c9b2-475e-4ff1-adef-2bba68835879.png)
+
+**PCI-DSS Data Storage**
+
+![image](https://user-images.githubusercontent.com/70591894/142047659-2c572dcf-48ab-4547-b3e9-999bff0ad7ae.png)
+
+**Organization Compliance**
+
+
 ***
 ## Gramm-Leach-Bliley (GLBA) and Sarbanes-Oxley (SOX)
 
