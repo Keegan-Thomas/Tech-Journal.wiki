@@ -24,6 +24,10 @@ coverage”
 * Omnibus Final Rule
    * Effective as of March 26, 2013
 
+**Who must comply?**
+
+![image](https://user-images.githubusercontent.com/70591894/142129393-3652a9b7-3df2-4314-bb17-c3d6f9f71312.png)
+
 ***
 ## Payment Card Industry Data Security Standard (PCI-DSS)
 
