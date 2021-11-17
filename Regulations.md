@@ -62,7 +62,50 @@ result in HIPPA Violation
 prominent media outlet
   * Less than 500 people Notify HHS
 
+**Omnibus Rule**
+* Filled gaps in current HIPAA and HITECH 
+regulations
+* Specified encryption standards of 
+electronically transmitted PHI
+* Allowed the Privacy and Security rules 
+to hold patient information 
+indefinitely
 
+**Penalties**
+* Penalties based on number of violations
+* Max fine can be evaluated for any violation (Even Cat. 1)
+* Category 1: $100 minimum per violation, max $50,000
+* Category 2: $1,000 minimum per violation, max $50,000
+* Category 3: $10,000 minimum per violation, max $50,000
+* Category 4: $50,000 minimum per violation, no max fine
+* Individuals may also receive criminal penalties, up to 10 years in 
+jail.
+
+
+**Implementation**
+* Wide range of regulations that an entity is required to comply with
+* Time intensive and costly to implement:
+   * Range from an average of $10k for a small practice to $14M for 
+large organizations
+   * Average of $3.1M for implementation (CMU Study)
+* Any small violation could result in a fine - need to always stay 
+complaint all of the time
+* Coordination across departments to ensure compliance is difficult
+
+**Benefits**
+* Required for many organizations to be compliant
+* Improves security of data across the healthcare industry
+* Adds a base level of trust of HIPPA compliant organizations
+* Requirement to report breaches increases transparency
+* Organizations don’t get fined
+
+**Drawbacks**
+* Required effort to become and stay compliant takes away the budget for 
+care-related activities
+* Degraded client/customer/patient experience, required to approve 
+record disclosure which can delay care
+* Expensive for organizations to stay compliant, increases overhead 
+and complexity
 
 ***
 ## Payment Card Industry Data Security Standard (PCI-DSS)
