@@ -2,7 +2,13 @@
 ***
 
 ## Health Insurance Portability and Accountability Act (HIPAA)
-
+**General Description**
+* Address use and disclosure of Personal Health Information
+* Contains standards for Individual’s rights to understand and 
+control how their health info is used
+* Intended to ensure health information is protected while allowing 
+hospitals to efficiently use the information
+* Balance between use of information and protection of privacy
 
 ***
 ## Payment Card Industry Data Security Standard (PCI-DSS)
