@@ -28,6 +28,42 @@ coverage”
 
 ![image](https://user-images.githubusercontent.com/70591894/142129393-3652a9b7-3df2-4314-bb17-c3d6f9f71312.png)
 
+**Privacy Rule**
+* National standard to protect individuals medical records 
+and other health information
+* Requires safeguards to protect the privacy of personal health 
+info
+* Sets limits and conditions on use and disclosures of 
+personal health information
+* Gives patients rights over health info
+* Rule which patients interact with the most
+
+**Security Rule**
+*  Meant to specifically deal with 
+electrically stored PHI
+*  Three main security safeguards
+   *  Administrative, creating policies 
+and procedures to show how the 
+the organization will comply with the 
+act
+   * Physical, to control physical 
+access to areas of data storage.
+   * Technical, To protect communication 
+of PHI over open networks
+
+**Breach Notification Rule**
+* Requires entities to provide 
+notification following a breach 
+of protected health information
+* Needs to be reported “without 
+reasonable delay” or could 
+result in HIPPA Violation
+  * More than 500 people must notify
+prominent media outlet
+  * Less than 500 people Notify HHS
+
+
+
 ***
 ## Payment Card Industry Data Security Standard (PCI-DSS)
 
