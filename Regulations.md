@@ -163,6 +163,69 @@ certification
 ***
 ## Gramm-Leach-Bliley (GLBA) and Sarbanes-Oxley (SOX)
 
+**What is GLBA?**
+
+The Gramm-Leach-Bliley Act requires companies that provide 
+consumers with financial products or services such as loans, financial or 
+investment advice, or insurance to explain their information sharing 
+practices to customers while safeguarding sensitive data.
+
+
+**GLBA History**
+* Enacted November 12, 1999, under President Bill Clinton
+* An attempt to update the financial industry and was meant to appeal the 
+Glass-Steagall Act of 1999
+* The Glass-Steagall Act of 1933 said that commercial banks were not 
+allowed to provide financial services such as insurance and investment 
+services, as a part of their business’s operation
+* The Glass-Steagall Act was created to protect bank depositors from 
+risk especially stock market volatility after the 1929 stock market 
+crash
+* In 1997, the Charter Pacific Bank of Agoura Hills in California sold 
+millions of their credit card numbers to an adult website company and 
+customers were getting billed for accessing these adult websites and 
+other services they did not use
+* In 1998, Nations Bank (BoA) shared customer information with third-party marketers (which violated their policies) without the customer’s knowledge. Then telemarketers charged those customers using the data provided. 
+* Due to those events and more, Congress added a Title V in the GLBA 
+provisions that gave privacy protections for financial information. 
+
+
+**GLBA Controls**
+* GLBA compliance requires financial 
+organizations to create and disclose a privacy 
+policy and clearly state how they collect 
+personal information about their customers and 
+intend to use it. 
+* Customers also retain the right to decide which 
+information an organization can take and use for 
+their operations. 
+* GLBA Can be broken down into three groups, 
+Financial Privacy Rule, Safeguard Rule and 
+Pretexting Rule 
+* The Financial  Privacy Rule requires organizations 
+to outline its intentions with the personal 
+financial information of the customer prior to the relationship may have. 
+* The Safeguard Rule requires organizations to 
+implement security controls for the protection of 
+customer personal information, this includes 
+implementation of audit procedures and 
+information disclosure controls. 
+* The Pretexting Rule is designed to counter 
+identity theft and stop employees or businesses 
+collecting information under false pretenses. 
+
+**GLBA Enforcement**
+* Enforced by the FTC (Federal Trade 
+Commission), and federal and banking 
+agencies and authorities
+* Penalties
+   * Institutions - up to $100,000 per 
+violation
+   * Individuals - up to $10,000 per 
+violation and 5 years imprisonment
+
+
+
 
 ***
 ## General Data Protection Regulation (GDPR)
