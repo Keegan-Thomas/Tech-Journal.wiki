@@ -10,6 +10,20 @@ control how their health info is used
 hospitals to efficiently use the information
 * Balance between use of information and protection of privacy
 
+**Background**
+* HIPAA was signed into law on August 21, 1996
+   * Created to “improve the portability and accountability of health insurance 
+coverage”
+   *  Intended to combat waste, fraud, and abuse in the health insurance industry
+* Privacy rule
+   * The compliance date was April 14, 2003
+*  Security rule
+  *  The compliance date was April 21, 2005
+* Breach Notification rule
+   *  Effective as of September 23, 2009
+* Omnibus Final Rule
+   * Effective as of March 26, 2013
+
 ***
 ## Payment Card Industry Data Security Standard (PCI-DSS)
 
