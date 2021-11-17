@@ -224,8 +224,60 @@ violation
    * Individuals - up to $10,000 per 
 violation and 5 years imprisonment
 
+**What is SOX?**
 
+The Sarbanes-Oxley Act mandates certain practices in financial record keeping. The act improved auditing and public disclosure of accounting 
+information to prevent fraudulent financial practices while protecting 
+shareholders and employees.
 
+**SOX History**
+* SOX ( Sarbanes-Oxley Act of 2002) was passed in Congress on July 30, 
+2002
+* Was a response to the financial scandals of the beginning of the 21st 
+century with companies such as Tyco International PLC, WorldCom, and 
+Enron Corporation
+* These frauds from high-profile companies negatively affected the 
+investors confidence and trustworthiness of the corporate financial 
+statements and led to many people asking for regulatory standards
+* The act created rules that required accounts, auditors, and corporate 
+officers to impose more strict recordkeeping requirements and if they 
+did not follow those rules there would be criminal penalties for violating 
+these laws
+
+**SOX Controls**
+* Section 302 mandates that senior corporate officers certify in writing that the 
+company’s financial statements comply with SEC disclosure requirements and 
+fairly present in all material aspects the operations and financial condition of the 
+issuer Holds the CEO and CFO responsible for reporting
+* Section 404 requires that internal controls and reporting methods be established 
+to prevent or discover problems
+* Section 802 defines rules for recordkeeping and auditing, this deals with 
+falsification and destruction of records,  states a retention period for keeping 
+records and outlines the records the company needs to store including 
+communications. 
+
+**SOX Enforcement**
+* Enforced by the SEC (Securities and 
+Exchange Commission)
+* Penalties
+   * Executives - up to $1 million and 10 
+years imprisonment
+   * “Willingly” certify noncompliant 
+financial reports increases penalties 
+to up to $5 million and 20 years 
+imprisonment
+
+**Difficulties**
+* Complying can be difficult at times since there is a lot of laws to consider when running a 
+company
+
+**Benefits**
+* More financial transparency between companies and shareholders
+* SOX combats fraud and holds corporations accountable for fraudulent activities
+
+**Drawbacks**
+* Can bring down a company even if only one or two people committed the violating acts
+* Hard to recoup reputation after violation is found and reported
 
 ***
 ## General Data Protection Regulation (GDPR)
