@@ -39,7 +39,11 @@ Services, JCB International)
 ![image](https://user-images.githubusercontent.com/70591894/142047659-2c572dcf-48ab-4547-b3e9-999bff0ad7ae.png)
 
 **Organization Compliance**
-
+* The difficulty for compliance differs based on organization size and available resources.  A large company like Amazon has the money to create servers and dedicated locations for data security, but 
+a mom-and-pop shop might only have a computer or a service they reallocate. 
+* The hardest to implement might be tracking all network data and resources due to the constant 
+financial requirement and/or need for dedicated personnel strictly for data protection
+* Controls 10 and 11 require dedicated time to implement and manage consistently, especially when considering the company's workflow impact. Testing a network and security controls while it’s live can cause slowdowns for employees.
 
 ***
 ## Gramm-Leach-Bliley (GLBA) and Sarbanes-Oxley (SOX)
