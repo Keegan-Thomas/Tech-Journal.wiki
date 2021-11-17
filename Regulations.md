@@ -45,6 +45,18 @@ a mom-and-pop shop might only have a computer or a service they reallocate.
 financial requirement and/or need for dedicated personnel strictly for data protection
 * Controls 10 and 11 require dedicated time to implement and manage consistently, especially when considering the company's workflow impact. Testing a network and security controls while it’s live can cause slowdowns for employees.
 
+**Benefits of PCI-DSS**
+* PCI-DSS created an unformed standard regarding data security for the payment card industry. 
+* The Regulation seems to be updated every couple of years ensuring that new issues are addressed. 
+* The implementation of security now means that down the line, the cost of data loss would be less than if you had no security in place.
+
+**Drawbacks of PCI - DSS**
+* It can be unrealistic to cover all controls exactly as defined; ie: there will be 
+some overlap and/or cutting corners
+* Additionally new forms of business such as Apple Pay, and Venmo caused 
+issues with PCI-DSS resulting in vague instructions regarding the third party 
+certification  
+
 ***
 ## Gramm-Leach-Bliley (GLBA) and Sarbanes-Oxley (SOX)
 
